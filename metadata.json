@@ -1,0 +1,5 @@
+{
+  "name": "T20 Cricket Simulator",
+  "description": "A browser-based T20 cricket game with realistic simulation, scoreboards, and commentary.",
+  "requestFramePermissions": []
+}
